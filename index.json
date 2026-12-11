@@ -57,6 +57,20 @@
       "publicKey": "+/BIwNznSsSORl6QSYpbqBemNHxovUdnrPVJwZSXqoQ=",
       "description": "X-Video (https://x-video.tube) · ExtSmith",
       "nsfw": true
+    },
+    {
+      "pluginId": "extsmith.en.chaturbate",
+      "name": "Chaturbate",
+      "versionCode": 3,
+      "versionName": "1.3",
+      "apiVersion": "1.0",
+      "author": "Ghostdarknessx",
+      "package": "https://github.com/ghostdarknessx/pipepipe-plugins/releases/download/chaturbate-v1.3/chaturbate-3.ppp",
+      "sha256": "b14ac71452012199d83a927684f8bd2c9c5cac9269a87f9a340a72d5a0640c75",
+      "signature": "pxOsEQYs6qO/y7vVnYWKDibbL4iE7Ed0pSWNd94ATUYd+tvnDv17JK6oDhDKbMijABngz9IxowfSjLLxZcgOAA==",
+      "publicKey": "+/BIwNznSsSORl6QSYpbqBemNHxovUdnrPVJwZSXqoQ=",
+      "description": "Chaturbate (https://chaturbate.com) · ExtSmith",
+      "nsfw": true
     }
   ]
 }
