@@ -1,0 +1,20 @@
+{
+  "formatVersion": 1,
+  "name": "NSFW",
+  "plugins": [
+    {
+      "pluginId": "extsmith.en.eporner",
+      "name": "Eporner",
+      "versionCode": 28,
+      "versionName": "1.28",
+      "apiVersion": "1.0",
+      "author": "Ghostdarknessx",
+      "package": "https://github.com/ghostdarknessx/pipepipe-plugins/releases/download/eporner-v1.28/eporner-28.ppp",
+      "sha256": "6db7e55e7cefcf1ea2a2cca783e42feebf4c017bcc11fdcfbd7d3b2c89f9ac6e",
+      "signature": "K2UjyuiiyVe8wOZzzoBORT1Iq/egDQgxbGYOHN3hPD4h5GHm4jp6WEVmlap9CPxS1PQmVYrgd62BlX/kWKc5Cg==",
+      "publicKey": "+/BIwNznSsSORl6QSYpbqBemNHxovUdnrPVJwZSXqoQ=",
+      "description": "Eporner (https://www.eporner.com) · ExtSmith",
+      "nsfw": true
+    }
+  ]
+}
