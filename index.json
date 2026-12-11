@@ -43,6 +43,20 @@
       "publicKey": "+/BIwNznSsSORl6QSYpbqBemNHxovUdnrPVJwZSXqoQ=",
       "description": "tPorn (https://tporn.xxx) · ExtSmith",
       "nsfw": true
+    },
+    {
+      "pluginId": "extsmith.en.xvideo",
+      "name": "X-Video",
+      "versionCode": 1,
+      "versionName": "1.1",
+      "apiVersion": "1.0",
+      "author": "Ghostdarknessx",
+      "package": "https://github.com/ghostdarknessx/pipepipe-plugins/releases/download/xvideo-v1.1/xvideo-1.ppp",
+      "sha256": "aa446cb382c603baa05577b85c09ffee8a236b143023d2c9be70d4c0efe59b02",
+      "signature": "SAVNwvfhYLJMY5PA4mRTqOjmvysl0G8vtQU4CNOYV5TioBlPTFqCvjBIiLaLLbCIYO+bOi4HWdnxgO/Ci/9pCQ==",
+      "publicKey": "+/BIwNznSsSORl6QSYpbqBemNHxovUdnrPVJwZSXqoQ=",
+      "description": "X-Video (https://x-video.tube) · ExtSmith",
+      "nsfw": true
     }
   ]
 }
