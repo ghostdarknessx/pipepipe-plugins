@@ -71,6 +71,20 @@
       "publicKey": "+/BIwNznSsSORl6QSYpbqBemNHxovUdnrPVJwZSXqoQ=",
       "description": "Chaturbate (https://chaturbate.com) · ExtSmith",
       "nsfw": true
+    },
+    {
+      "pluginId": "extsmith.en.porcore",
+      "name": "PorCore",
+      "versionCode": 1,
+      "versionName": "1.1",
+      "apiVersion": "1.0",
+      "author": "Ghostdarknessx",
+      "package": "https://github.com/ghostdarknessx/pipepipe-plugins/releases/download/porcore-v1.1/porcore-1.ppp",
+      "sha256": "2c5acc90dfb4d3ddc3e910607de55a3162cc2ff1452bfc80228e566b23053081",
+      "signature": "LfxsvSgO7ThKfg1cmt5EmwpuXskzTXY5EzrqPxcWOuPId2J53Ci27lL8Usj/N5iWVMnlq1eN8Tn5i0ld6cIZCQ==",
+      "publicKey": "+/BIwNznSsSORl6QSYpbqBemNHxovUdnrPVJwZSXqoQ=",
+      "description": "PorCore (https://porcore.com) · ExtSmith",
+      "nsfw": true
     }
   ]
 }
