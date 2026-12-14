@@ -75,13 +75,13 @@
     {
       "pluginId": "extsmith.en.porcore",
       "name": "PorCore",
-      "versionCode": 1,
-      "versionName": "1.1",
+      "versionCode": 2,
+      "versionName": "1.2",
       "apiVersion": "1.0",
       "author": "Ghostdarknessx",
-      "package": "https://github.com/ghostdarknessx/pipepipe-plugins/releases/download/porcore-v1.1/porcore-1.ppp",
-      "sha256": "2c5acc90dfb4d3ddc3e910607de55a3162cc2ff1452bfc80228e566b23053081",
-      "signature": "LfxsvSgO7ThKfg1cmt5EmwpuXskzTXY5EzrqPxcWOuPId2J53Ci27lL8Usj/N5iWVMnlq1eN8Tn5i0ld6cIZCQ==",
+      "package": "https://github.com/ghostdarknessx/pipepipe-plugins/releases/download/porcore-v1.2/porcore-2.ppp",
+      "sha256": "99f17b999caa42cab9fc4bc7c2f7d2f00bc7975fdbc1b0c5cbf4f2b5448766ce",
+      "signature": "UlZjpmD46sawD9Ho0QANDP+AdtF2lh2xXIXa01ZiZGuOAQRoGFDfMZn5U4tp1jyGAOA2nTGNvX8RkvenyCKMBw==",
       "publicKey": "+/BIwNznSsSORl6QSYpbqBemNHxovUdnrPVJwZSXqoQ=",
       "description": "PorCore (https://porcore.com) · ExtSmith",
       "nsfw": true
