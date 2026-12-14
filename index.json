@@ -33,13 +33,13 @@
     {
       "pluginId": "extsmith.en.tporn",
       "name": "tPorn",
-      "versionCode": 2,
-      "versionName": "1.2",
+      "versionCode": 3,
+      "versionName": "1.3",
       "apiVersion": "1.0",
       "author": "Ghostdarknessx",
-      "package": "https://github.com/ghostdarknessx/pipepipe-plugins/releases/download/tporn-v1.2/tporn-2.ppp",
-      "sha256": "f8c948532be4bc6ae4a3bf5895f207c0e6eec6661b82b86b56dae064027b3e83",
-      "signature": "s1DFgm5LOvRef3ngsatEcaDs5nhcqEt8zxXeue7I82JHULuVRuYj9Bvg2JVUJb0e6fu0FZsU66dq8y2fS088Dg==",
+      "package": "https://github.com/ghostdarknessx/pipepipe-plugins/releases/download/tporn-v1.3/tporn-3.ppp",
+      "sha256": "85dec0167f5e43a4a58d088e0aa7f768f17f0e2ee4c3041710ee9a6d56097340",
+      "signature": "Qg4W3H+AH4+8lglfm5RuDVfcz/eUx3FGluvDKp5jFG80K20SV80/oT3MJipXZFPcdT3N30IieufnulhruSszCg==",
       "publicKey": "+/BIwNznSsSORl6QSYpbqBemNHxovUdnrPVJwZSXqoQ=",
       "description": "tPorn (https://tporn.xxx) · ExtSmith",
       "nsfw": true
