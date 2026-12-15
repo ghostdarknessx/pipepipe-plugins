@@ -89,13 +89,13 @@
     {
       "pluginId": "extsmith.ptbr.xvideos",
       "name": "XVideos",
-      "versionCode": 3,
-      "versionName": "1.3",
+      "versionCode": 4,
+      "versionName": "1.4",
       "apiVersion": "1.0",
       "author": "ExtSmith",
-      "package": "https://github.com/ghostdarknessx/pipepipe-plugins/releases/download/xvideos-v1.3/xvideos-3.ppp",
-      "sha256": "f80730245a293c221a185cb708f490834a56cce667699b36ba74aecff49b9246",
-      "signature": "eh/Hzh2EnAy+kwMEhjcfYA97SiUUxPg9d2p0GIhHY9qTiQRuBW8nB58pnn2k4ZxcGcw6BuY+C4Pu1+C3L5tGBQ==",
+      "package": "https://github.com/ghostdarknessx/pipepipe-plugins/releases/download/xvideos-v1.4/xvideos-4.ppp",
+      "sha256": "9674cefc4f136c695264abfca330e76498ea0c356eaac7f3bdebfd93edd06825",
+      "signature": "sRvWbqKPzMm66Rq2G8k4pgnq3vE5hVD7/jh0LkmmbqXPYmC1djubmCouyUsOxwoUeweeyHj2yykp8AUA5YrFCA==",
       "publicKey": "+/BIwNznSsSORl6QSYpbqBemNHxovUdnrPVJwZSXqoQ=",
       "description": "XVideos (https://www.xvideos.com) · ExtSmith",
       "nsfw": true
