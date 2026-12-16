@@ -61,13 +61,13 @@
     {
       "pluginId": "extsmith.en.chaturbate",
       "name": "Chaturbate",
-      "versionCode": 6,
-      "versionName": "1.6",
+      "versionCode": 7,
+      "versionName": "1.7",
       "apiVersion": "1.0",
       "author": "Ghostdarknessx",
-      "package": "https://github.com/ghostdarknessx/pipepipe-plugins/releases/download/chaturbate-v1.6/chaturbate-6.ppp",
-      "sha256": "472d5eeb724f8e1b657b6534c75feb1d16382dafebdece615cb59687d79dc908",
-      "signature": "XKGAgYpJG8TN0gqzfxoiD2mjFxOfadGxSuGCJV4Y0zRQwZQxcroVuK6GSPc+PkjiHlW3uSz/UXRel2A6jouLBg==",
+      "package": "https://github.com/ghostdarknessx/pipepipe-plugins/releases/download/chaturbate-v1.7/chaturbate-7.ppp",
+      "sha256": "3ad57c499153afa674071cd7d1e5aed1ddd990aa2f59c5b1cab53e67c231f80c",
+      "signature": "ZxEVJ+53t5VMtMbdrNCbvuhfBRBpbdIQztCwqhK7+40sMq7FNtS7BQMD+GStXRDCqluZHXZxXSU45tJl3ObYDg==",
       "publicKey": "+/BIwNznSsSORl6QSYpbqBemNHxovUdnrPVJwZSXqoQ=",
       "description": "Chaturbate (https://chaturbate.com) · ExtSmith",
       "nsfw": true
