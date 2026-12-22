@@ -59,20 +59,6 @@
       "nsfw": true
     },
     {
-      "pluginId": "extsmith.en.chaturbate",
-      "name": "Chaturbate",
-      "versionCode": 8,
-      "versionName": "1.8",
-      "apiVersion": "1.0",
-      "author": "Ghostdarknessx",
-      "package": "https://github.com/ghostdarknessx/pipepipe-plugins/releases/download/chaturbate-v1.8/chaturbate-8.ppp",
-      "sha256": "4ad23948853d54a832e26dad14e821695ad39b1bf92a7a04fbffcca262a6401a",
-      "signature": "FHPXkbKrV49ByvJYXbWTDAE6g09EU6a8GmGnUrSQZafJ3mKMj02HMLKps1/0t7Gt+RrsgE6F/v0xNMRFqUqxBA==",
-      "publicKey": "+/BIwNznSsSORl6QSYpbqBemNHxovUdnrPVJwZSXqoQ=",
-      "description": "Chaturbate (https://chaturbate.com) · ExtSmith",
-      "nsfw": true
-    },
-    {
       "pluginId": "extsmith.en.porcore",
       "name": "PorCore",
       "versionCode": 6,
