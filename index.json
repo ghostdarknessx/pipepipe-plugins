@@ -47,13 +47,13 @@
     {
       "pluginId": "extsmith.en.xvideo",
       "name": "X-Video",
-      "versionCode": 9,
-      "versionName": "1.9",
+      "versionCode": 10,
+      "versionName": "1.10",
       "apiVersion": "1.0",
       "author": "Ghostdarknessx",
-      "package": "https://github.com/ghostdarknessx/pipepipe-plugins/releases/download/xvideo-v1.9/xvideo-9.ppp",
-      "sha256": "c1cf323765a4b8d78663e147d820b5080fdbf42dc82ee8ef719154fab78b1a01",
-      "signature": "CIYcpyjTJZjZ1W1nBXGE3QxqW5XsCw62mGhkE6vN1j0qW5NTIjyudaEOm6YTwUrCVIuuk4yAUCG4dFUKDLpRCA==",
+      "package": "https://github.com/ghostdarknessx/pipepipe-plugins/releases/download/xvideo-v1.10/xvideo-10.ppp",
+      "sha256": "647ec1fb0bb5d50d3c0f21801303d872cb1fd0014b8c90cfca1e97d62b82b270",
+      "signature": "yep/kTDJINaU3Juv1u0jS8FIdLE5dNWdKihl6W7ofAMZyps4FVWl21PiUEUdwEEjqzHnNl1DGh58oJOArDIpAQ==",
       "publicKey": "+/BIwNznSsSORl6QSYpbqBemNHxovUdnrPVJwZSXqoQ=",
       "description": "X-Video (https://x-video.tube) · ExtSmith",
       "nsfw": true
