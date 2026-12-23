@@ -19,13 +19,13 @@
     {
       "pluginId": "extsmith.en.hentaiser",
       "name": "Hentaiser",
-      "versionCode": 8,
-      "versionName": "1.8",
+      "versionCode": 9,
+      "versionName": "1.9",
       "apiVersion": "1.0",
       "author": "Ghostdarknessx",
-      "package": "https://github.com/ghostdarknessx/pipepipe-plugins/releases/download/hentaiser-v1.8/hentaiser-8.ppp",
-      "sha256": "d27645ed125c5300f0e2c7ffc1282045a631674d63a8e1d6b755b841e4b71d77",
-      "signature": "8TKNHbVzGfq3tFX/L8gTbRzQYyKD0CFPCYpKYLfz5YK6RZ9vD8vR/BMOGjetHCCYe3ZJsGruJm0ZTQ3Jt4H3AQ==",
+      "package": "https://github.com/ghostdarknessx/pipepipe-plugins/releases/download/hentaiser-v1.9/hentaiser-9.ppp",
+      "sha256": "58a6247e3c8f1b4836dd49dcd2c55580a27d43e14e4cbfdbf9c6b8b7b88fb95f",
+      "signature": "zunIYIK2aUMbe9X8aQj2qfpstCk4vqQZfzvwZF0mn5XhCRrsso2Y1iprXI9ng7oHpF/bxNdd965gzS+23VExAw==",
       "publicKey": "+/BIwNznSsSORl6QSYpbqBemNHxovUdnrPVJwZSXqoQ=",
       "description": "Hentaiser (https://app.hentaiser.app) · ExtSmith",
       "nsfw": true
