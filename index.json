@@ -5,13 +5,13 @@
     {
       "pluginId": "extsmith.en.eporner",
       "name": "Eporner",
-      "versionCode": 35,
-      "versionName": "1.35",
+      "versionCode": 36,
+      "versionName": "1.36",
       "apiVersion": "1.0",
       "author": "Ghostdarknessx",
-      "package": "https://github.com/ghostdarknessx/pipepipe-plugins/releases/download/eporner-v1.35/eporner-35.ppp",
-      "sha256": "8f5492fd115931c8a3fb2be476f3087b1d8550d50607d51e8e2a0b5d1930b3f9",
-      "signature": "AzqzAohQxQY7cmTM2N91SPa7ek8AewBE3N2rDwuXwDhx5OLQY7+BnC83CemlKNJigXEdzFaaa7aQZOg6+3jPBQ==",
+      "package": "https://github.com/ghostdarknessx/pipepipe-plugins/releases/download/eporner-v1.36/eporner-36.ppp",
+      "sha256": "e6dec8889fd911acef321b838f41accf17997cc28a51ffd51a1e6b381b9f9873",
+      "signature": "wPO10GLPdkFc5rQ9+xEHD81zK1GzVpbjIg5+NUBX4miUv7SNW+0aGgmQdm35sQv63vv9ZsUeIyJXc9MSteU4CA==",
       "publicKey": "+/BIwNznSsSORl6QSYpbqBemNHxovUdnrPVJwZSXqoQ=",
       "description": "Eporner (https://www.eporner.com) · ExtSmith",
       "nsfw": true
